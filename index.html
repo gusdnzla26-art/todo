@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>투두리스트</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>📝 투두리스트</h1>
+
+    <div class="input-row">
+      <input id="todoInput" type="text" placeholder="할 일 입력 (Enter로 추가)" />
+      <button id="addBtn">추가</button>
+    </div>
+
+    <div class="toolbar">
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">전체</button>
+        <button class="filter-btn" data-filter="active">진행중</button>
+        <button class="filter-btn" data-filter="done">완료</button>
+      </div>
+
+      <div class="actions">
+        <button id="clearDoneBtn">완료삭제</button>
+        <button id="clearAllBtn">전체삭제</button>
+      </div>
+    </div>
+
+    <p class="counter" id="counter"></p>
+
+    <ul id="todoList" class="list"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
